@@ -88,12 +88,3 @@ This is an initial, single-agent prototype.
 3. Adapt explanations and practice questions to student performance.
 4. Evaluate answer quality and learning outcomes using a defined test set.
 
-## Project origin and attribution
-
-This repository is a simplified single-tutor adaptation inspired by the open-source project [AI Tutor: A Multi-Agent Educational Assistant](https://github.com/Alroma79/ai-tutor-public), originally published by Alex Ramazanovich under the MIT License.
-
-The original copyright and MIT License notice are retained in `LICENSE`. This version removes the original multi-role elevator-pitch workflow and implements a single engineering tutor with a new teaching prompt and simplified session handling.
-
-## License
-
-MIT License. See `LICENSE`.
