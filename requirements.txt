@@ -1,0 +1,4 @@
+chainlit==2.2.1
+langchain-core==0.3.41
+langchain-openai==0.3.7
+python-dotenv==1.0.1
